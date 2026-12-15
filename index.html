@@ -74,110 +74,47 @@ includeHTML();
 <!-- Body 											                         -->
 <!-- ####################################################################### -->
 
-<div style=" Width: 100%; 
-	margin-left: auto; 
-	margin-right: auto;
-	text-align: center;
-	vertical-align: top; 
-	">
+<!-- ####################################################################### -->
+<!-- Bookshelf:  each book is a link placed over the picture, sized in %   -->
+<!-- of the SVG (753 x 841.58) so the links stay aligned at any width.     -->
+<!-- ####################################################################### -->
+<style>
+    .shelf { position: relative; width: 100%; max-width: 1050px; margin-left: auto; margin-right: auto; }
+    .shelf img { display: block; width: 100%; height: auto; }
+    .shelf a.book { position: absolute; display: block; }
+    .shelf a.book:hover { outline: 3px solid rgba(255, 215, 0, 0.8); }
+</style>
+<div class="shelf">
+    <img src="Bookshelf/Rosetta-03.svg" alt="Rosetta bookshelf">
 
-    <img src="Bookshelf/Rosetta-02.png" alt="HTML Map"
-	usemap="#html1" 
-    	style=" Width: 1050px; 
-	    margin-left: auto; 
-	    margin-right: auto;
-	    text-align: center;
-	    vertical-align: top; 
-	    ">
+<!-- Row 1 -->
+    <!-- Rosetta Overview -->
+    <a class="book" href="https://rosetta.colvintools.com/Rosetta_User_Manual/Overview.html" target="new" title="Rosetta Overview" style="left:2.76%; top:18.32%; width:5.24%; height:31.27%;"></a>
+    <!-- Rosetta User Manual -->
+    <a class="book" href="https://rosetta.colvintools.com/Rosetta_User_Manual/" target="new" title="Rosetta User Manual" style="left:8.00%; top:13.55%; width:7.71%; height:36.05%;"></a>
+    <!-- Rosetta gCode Library -->
+    <a class="book" href="https://rosetta.colvintools.com/Rosetta_Gcode_Library/" target="new" title="Rosetta Gcode Library" style="left:15.90%; top:13.55%; width:7.71%; height:36.05%;"></a>
+    <!-- gCode Quick Reference -->
+    <a class="book" href="https://linuxcnc.org/docs/html/gcode.html" target="new" title="Gcode Quick Reference" style="left:23.81%; top:13.55%; width:6.67%; height:36.05%;"></a>
+    <!-- User Forum -->
+    <a class="book" href="https://colvintools.com/Rosetta/Forum/index.php" target="new" title="User Forum" style="left:30.67%; top:13.55%; width:6.67%; height:36.05%;"></a>
+    <!-- Ornamental Turner's Handy Book -->
+    <a class="book" href="https://rosetta.colvintools.com/Documents/OTHB.pdf" target="new" title="Ornamental Turner&#x27;s Handy Book" style="left:44.67%; top:19.77%; width:30.86%; height:3.83%;"></a>
+    <!-- Sharpening Handbook -->
+    <a class="book" href="https://sharpeninghandbook.info" target="new" title="Sharpening Handbook" style="left:83.33%; top:30.76%; width:7.14%; height:18.83%;"></a>
+    <!-- OT Book of Knowledge -->
+    <a class="book" href="https://OTBoK.info" target="new" title="Ornamental Turning Book of Knowledge" style="left:90.57%; top:13.72%; width:6.67%; height:35.88%;"></a>
+    <!-- Rosetta TV -->
+    <a class="book" href="https://www.youtube.com/playlist?list=PL9WeBVI2Iby6HMYFQFcAu5I1L3QOwVCcS" target="new" title="Rosetta TV" style="left:40.10%; top:26.08%; width:29.52%; height:19.00%;"></a>
+
+<!-- Row 2 -->
+    <!-- Support Manual -->
+    <a class="book" href="https://rosetta.colvintools.com/Rosetta_Support_Manual/" target="new" title="Support Manual" style="left:2.67%; top:57.43%; width:7.90%; height:36.13%;"></a>
+    <!-- Colvin Tools -->
+    <a class="book" href="https://www.colvintools.com/" target="new" title="Colvin Tools" style="left:83.71%; top:59.39%; width:6.86%; height:34.17%;"></a>
+    <!-- Lindow Rose Engine -->
+    <a class="book" href="https://www.LindowRoseEngine.com/" target="new" title="Lindow Rose Engine" style="left:90.76%; top:59.39%; width:6.57%; height:34.17%;"></a>
 </div>
-
-<!-- area map based on an image size of 1050px wide -->
-<map name = "html1">
-
-<!-- ####################################################################### -->
-<!-- Row 1                                                                   -->
-
-<!-- Rosetta Overview -->
-    <area shape = "rect" coords = "29,215,84,582"
-        href = "https://rosetta.colvintools.com/Rosetta_User_Manual/Overview.html"
-        target = "new"
-    	alt = "OTBoK"
-        />
-<!-- Rosetta User Manual -->
-    <area shape = "rect" coords = "84,159,165,582"
-        href = "https://rosetta.colvintools.com/Rosetta_User_Manual/"
-        target = "new"
-    	alt = "Rosetta User Manual"
-        />
-<!-- Rosetta gCode Library -->
-    <area shape = "rect" coords = "167,159,248,582"
-        href = "https://rosetta.colvintools.com/Rosetta_Gcode_Library/"
-        target = "new"
-	    alt = "Rosetta gCode Library"
-        />
-<!-- gCode Quick Reference -->
-    <area shape = "rect" coords = "250,159,320,582"
-        href = "https://linuxcnc.org/docs/html/gcode.html"
-        target = "new"
-    	alt = "gCode Quick Reference"
-        />
-        <!-- User Forum -->
-    <area shape = "rect" coords = "322,159,392,582"
-        href = "https://colvintools.com/Rosetta/Forum/index.php"
-        target = "new"
-    	alt = "User Forum"
-        />
-
-<!-- Ornamental Turner's Handy Book -->
-    <area shape = "rect" coords = "469,232,793,277"
-        href = "https://rosetta.colvintools.com/Documents/OTHB.pdf"
-        target = "new"
-    	alt = "Ornamental Turners Handy Book"
-        />
-
-<!-- Sharpening Handbook -->
-    <area shape = "rect" coords = "875,361,950,582"
-        href = "https://sharpeninghandbook.info"
-        target = "new"
-    	alt = "Sharpening Handbook"
-        />
-<!-- OT Book of Knowledge -->
-    <area shape = "rect" coords = "951,161,1021,582"
-        href = "https://OTBoK.info"
-        target = "new"
-    	alt = "OTBoK"
-        />
-
-<!-- Rosetta TV -->
-    <area shape = "rect" coords = "421,306,731,529" 
-        href = "https://www.youtube.com/playlist?list=PL9WeBVI2Iby6HMYFQFcAu5I1L3QOwVCcS" 
-        target = "new"
-    	alt = "Rosetta Videos"
-        />
-
-<!-- ####################################################################### -->
-<!-- Row 2                                                                   -->
-
-<!-- Support Manual -->
-    <area shape = "rect" coords = "28,674,86,1098"
-        href = "https://rosetta.colvintools.com/Rosetta_Support_Manual/"
-        target = "new"
-    	alt = "Support Manual"
-        />
-<!-- Colvin Tools -->
-    <area shape = "rect" coords = "879,697,951,1098" 
-        href = "https://www.colvintools.com/" 
-        target = "new"
-    	alt = "Colvin Tools"
-        />
-<!-- Lindow Rose Engine -->
-    <area shape = "rect" coords = "953,697,1022,1098" 
-        href = "https://www.LindowRoseEngine.com/" 
-        target = "new"
-    	alt = "Lindow Rose Engine"
-        />
-
-</map>
 
 <!-- ####################################################################### -->
 <!-- Footer                                                                  -->
