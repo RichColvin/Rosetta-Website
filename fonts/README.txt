@@ -1,4 +1,4 @@
-Colvin Tools font kit - Version 1.0, 17 December 2026, R. Colvin
+Colvin Tools font kit - Version 1.1, 17 December 2026, R. Colvin
 
 Copy this whole folder into a site as fonts/ and link fonts.css from each page's <head>
 (see the comment at the top of fonts.css). Then use the families in CSS as usual, e.g.
@@ -26,6 +26,10 @@ Where they came from
   U+0300-036F, U+1E00-1EFF, U+2000-22FF and a few more), keeping kerning, ligatures and other
   OpenType features. Libre Caslon Text has no Greek letters, which is why the Sharpening
   Handbook sets alpha and beta in Garamond.
+  One change to a font's behavior: Libre Caslon Text Italic switches on its "st" and "sp"
+  ligatures (drawn with an old-fashioned long s) by default, so they were moved out of its
+  standard ligatures; a page can still ask for them with font-variant-ligatures:
+  discretionary-ligatures. (Version 1.1, 17 December 2026.)
   Libre Baskerville is left exactly as Google Fonts ships it (.ttf, not cut down), because its
   license reserves the name "Libre Baskerville" for unmodified copies.
 
